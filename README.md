@@ -1,2 +1,2 @@
 # BT6-Monstarlab
-Todo List 
+Todo List base
